@@ -1,2 +1,3 @@
 1st commit in remote repository
 hi buddy
+hello buddy
